@@ -1,0 +1,113 @@
+
+Sound Doctrine Ministry Training Academy
+
+
+#---------- CATEGORY ----------#
+
+Categories
+
+Online
+Classes
+For Remote Learning.
+
+Consectetur adipiscing elit sed do eiusmod tempor.
+
+Sound Doctrine Ministry Training Academy
+Internal content notes for the site template — updated to reflect ministry-focused copy and contact info.
+
+
+#---------- HEADER ----------#
+
+alt = Sound Doctrine logo
+
+Home
+About
+Programs
+Articles
+Contact
+
+
+#---------- HERO ----------#
+
+Strengthen Your Ministry
+
+Bible-centered training for leaders, pastors, and church workers.
+
+Explore Programs
+
+alt = hero banner
+
+
+
+#---------- PROGRAMS ----------#
+
+Programs
+
+Training tracks for ministry leaders and church workers.
+
+Biblical Theology
+In-depth study of Scripture and systematic theology.
+6 Courses
+
+Pastoral Ministry
+Practical training for preaching, pastoral care and leadership.
+5 Courses
+
+Christian Education
+Equip teachers and ministry leaders to teach the Bible.
+4 Courses
+
+Youth & Family Ministry
+Discipleship and youth leadership training.
+
+
+#---------- ABOUT ----------#
+
+About Us
+
+Preparing Leaders with Sound Doctrine
+
+Sound Doctrine Ministry Training Academy provides accessible, Bible-centered training for those called to serve the local church.
+
+Experienced Faculty
+Accessible Online Training
+Ministry-Focused Curriculum
+
+
+#---------- COURSES ----------#
+
+Featured Courses
+
+Foundations of Biblical Doctrine — Free
+Pastoral Care & Counseling — $25
+Teaching the Bible Effectively — $15
+
+
+#---------- BLOG ----------#
+
+Latest Insights
+News & Articles from Sound Doctrine
+
+How to Prepare a Clear Biblical Sermon — Nov 01, 2025
+Leading Small Groups That Make Disciples
+Foundations for Biblical Counseling
+
+
+#---------- FOOTER ----------#
+
+alt = Sound Doctrine logo
+
+Sound Doctrine Ministry Training Academy equips leaders and church workers through Bible-centered training and practical ministry courses.
+
+Address:
+123 Gospel Way, Nashville, TN 37203
+Call:
++1 (615) 555-0123
+Email:
+info@sounddoctrine.org
+
+Contacts
+Enter your email address to join our mailing list for course announcements and ministry resources.
+
+
+Copyright 2025 All Rights Reserved by Sound Doctrine Ministry Training Academy
